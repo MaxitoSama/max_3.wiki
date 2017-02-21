@@ -1,1 +1,1 @@
-https://github.com/MaxitoSama/max_3.wiki.git
+https://github.com/MaxitoSama/max_3/wiki/The-Two
